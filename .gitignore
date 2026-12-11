@@ -1,0 +1,17 @@
+# source images, generated tiles and rendered video
+full_tiff/
+work/
+out/
+*.tif
+*.tiff
+*.mp4
+*.png
+*.jpg
+
+# camera paths (they embed thumbnail images); remove this line to version them
+paths/
+
+# python
+.venv/
+__pycache__/
+*.pyc
